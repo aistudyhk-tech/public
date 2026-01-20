@@ -1,0 +1,2 @@
+/app https://script.google.com/macros/s/AKfycbzQIJ5JlegTkSNa_g7_ZtdrGbiM-xNh4cPAKaKini4Jrxjaqyhs2srWOFDXuVA2uXoC/exec 302
+/app/* https://script.google.com/macros/s/AKfycbzQIJ5JlegTkSNa_g7_ZtdrGbiM-xNh4cPAKaKini4Jrxjaqyhs2srWOFDXuVA2uXoC/exec/:splat 302
